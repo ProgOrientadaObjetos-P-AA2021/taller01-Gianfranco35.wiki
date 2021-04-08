@@ -21,3 +21,6 @@ A diferencia de los diagramas estructurales, muestran como se comporta un sistem
 5. Diagrama de comunicación
 6. Diagrama de tiempos
 7. Diagrama global de interacciones
+# Bibliografia
+
+* ▷ Todos los diagramas UML. Teoría y ejemplos. (2020, 16 agosto). DiagramasUML.com. https://diagramasuml.com/
